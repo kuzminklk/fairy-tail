@@ -34,6 +34,20 @@ Keep the stage static; avoid full-screen transform animations that can break mob
 Preserve accessibility: skip link, focus states, native dialogs, reduced-motion support, and no-JavaScript readability.  
 Document behavior changes in `docs/specs` and architectural choices in `docs/decisions`.
 
+### Git
+
+- Write small, descriptive English commits, one change per commit.
+- Every commit authored by an AI agent ends with the trailers
+  `Agent: <harness-name>` and `Model: <model-name>`.
+- Use the actual harness and model identifiers. For example:
+  `Agent: DeepSeek Harness` and `Model: DeepSeek V4.1 Flash High`.
+- The trailers are the final block of the commit message, separated from the
+  body by a blank line. Do not put anything after them.
+- Do not duplicate trailers when amending. Human-authored commits may omit
+  them; do not add trailers on behalf of a human author.
+- Rewriting published history to add missing trailers is allowed only when the
+  repository owner explicitly requests it.
+
 ### Documentation
 
 - `docs/specs` — feature specifications and acceptance criteria.
