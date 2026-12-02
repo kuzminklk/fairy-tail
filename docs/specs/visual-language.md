@@ -41,7 +41,8 @@ poetry over changing images, on screens from small phones to wide monitors.
   stage. The filmstrip deliberately mixes the original frame numbers instead of
   reading as a second chronological index.
 - Footer: a small sans-serif credit line carries the project relationship
-  (“Digital Belarus”), the author link, and the GitHub source; links use the
+  (“Цифровая Беларусь”, Digital Belarus), the author link, and the GitHub source;
+  links use the
   same quiet underline language as the rest of the footer.
 - Reduced motion: animation and smooth scrolling are suppressed; reveal
   content is shown immediately.
