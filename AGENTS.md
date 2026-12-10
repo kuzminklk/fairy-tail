@@ -40,7 +40,10 @@ Document behavior changes in `docs/specs` and architectural choices in `docs/dec
 - Every commit authored by an AI agent ends with the trailers
   `Agent: <harness-name>` and `Model: <model-name>`.
 - Use the actual harness and model identifiers. For example:
-  `Agent: DeepSeek Harness` and `Model: DeepSeek V4.1 Flash High`.
+  `Agent: DeepSeek Harness` and `Model: DeepSeek V4.1 Flash (High)`.
+- Put effort/tier qualifiers in parentheses (e.g. `(Max)`, never `Flash Max`);
+  `Orchestrator` is reserved for Antigravity plan/execute runs and is never used
+  with DeepSeek Harness.
 - The trailers are the final block of the commit message, separated from the
   body by a blank line. Do not put anything after them.
 - Do not duplicate trailers when amending. Human-authored commits may omit
